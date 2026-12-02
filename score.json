@@ -1,21 +1,22 @@
 {
-  "score": 50,
-  "confidence": 0.25,
+  "score": 44,
+  "confidence": 0.19,
   "regime": "Normal",
   "tregime": "Seitwärts",
   "calMults": {
     "Trend": 1,
     "CVD": 1,
     "Fear & Greed": 1,
-    "Long/Short": 1
+    "Long/Short": 1,
+    "Orderbook": 1
   },
-  "dominance": 57.71331953788882,
-  "price": 60055,
-  "t": 1796201690,
+  "dominance": 57.69815970640316,
+  "price": 60010,
+  "t": 1796202291,
   "fv": 6,
   "rearview": {
     "rvv": 2,
-    "points": 20175,
+    "points": 20176,
     "tage": 144,
     "rows": [
       {
@@ -270,44 +271,44 @@
     ],
     "tfAktuell": {
       "3m": {
-        "score": 58,
+        "score": 56,
         "typ": "mitte",
-        "t": 1796201688
+        "t": 1796202288
       },
       "5m": {
-        "score": 60,
+        "score": 64,
         "typ": "high",
-        "t": 1796201688
+        "t": 1796202288
       },
       "15m": {
-        "score": 68,
-        "typ": "high",
-        "t": 1796201688
+        "score": 53,
+        "typ": "mitte",
+        "t": 1796202288
       },
       "1h": {
-        "score": 72,
+        "score": 64,
         "typ": "high",
-        "t": 1796201688
+        "t": 1796202288
       },
       "4h": {
-        "score": 58,
-        "typ": "mitte",
-        "t": 1796201688
+        "score": 64,
+        "typ": "high",
+        "t": 1796202288
       },
       "1d": {
-        "score": 28,
+        "score": 33,
         "typ": "low",
-        "t": 1796201688
+        "t": 1796202288
       },
       "1w": {
-        "score": 28,
+        "score": 33,
         "typ": "low",
-        "t": 1796201688
+        "t": 1796202288
       },
       "1M": {
-        "score": 28,
+        "score": 33,
         "typ": "low",
-        "t": 1796201688
+        "t": 1796202288
       }
     }
   },
@@ -322,42 +323,42 @@
     "windows": [
       {
         "windowHours": 1,
-        "flips": 0,
+        "flips": 1,
         "n": 6,
-        "flipsPerHour": 0,
-        "unstable": false
-      },
-      {
-        "windowHours": 4,
-        "flips": 4,
-        "n": 24,
         "flipsPerHour": 1,
         "unstable": true
       },
       {
+        "windowHours": 4,
+        "flips": 5,
+        "n": 24,
+        "flipsPerHour": 1.25,
+        "unstable": true
+      },
+      {
         "windowHours": 12,
-        "flips": 6,
+        "flips": 7,
         "n": 72,
-        "flipsPerHour": 0.5,
+        "flipsPerHour": 0.5833333333333334,
         "unstable": true
       },
       {
         "windowHours": 24,
-        "flips": 6,
+        "flips": 7,
         "n": 144,
-        "flipsPerHour": 0.25,
+        "flipsPerHour": 0.2916666666666667,
         "unstable": false
       }
     ],
     "anyUnstable": true,
     "worst": {
       "windowHours": 4,
-      "flips": 4,
+      "flips": 5,
       "n": 24,
-      "flipsPerHour": 1,
+      "flipsPerHour": 1.25,
       "unstable": true
     },
-    "flips": 4,
+    "flips": 5,
     "n": 24,
     "windowHours": 4
   },
@@ -389,8 +390,8 @@
     },
     {
       "pair": "CVD × Trend",
-      "agreement": 0.6018651362984218,
-      "n": 1394
+      "agreement": 0.6014336917562724,
+      "n": 1395
     },
     {
       "pair": "CVD × RSI",
@@ -399,8 +400,8 @@
     },
     {
       "pair": "Orderbook × Trend",
-      "agreement": 0.5603015075376885,
-      "n": 398
+      "agreement": 0.5614035087719298,
+      "n": 399
     },
     {
       "pair": "Orderbook × RSI",
@@ -513,9 +514,9 @@
       }
     }
   },
-  "pulsePoints": 20175,
-  "activityPoints": 20053,
-  "outlierPoints": 20054,
+  "pulsePoints": 20176,
+  "activityPoints": 20054,
+  "outlierPoints": 20055,
   "datenbasisSeit": 1783720226,
   "langzeitT": 1796170162,
   "trendRegimeCal": [
@@ -536,7 +537,7 @@
     }
   ],
   "konfluenz": {
-    "points": 20054,
+    "points": 20055,
     "coins": [
       {
         "sym": "DOT",
@@ -583,8 +584,8 @@
     ]
   },
   "dominanceTrend": {
-    "current": 57.71,
-    "recentAvg": 57.94,
+    "current": 57.7,
+    "recentAvg": 57.93,
     "baseAvg": 59.03,
     "delta": -1.1
   },
@@ -766,11 +767,11 @@
   },
   "fvg": {
     "15m": {
-      "n": 2262,
+      "n": 2263,
       "filledN": 1555,
       "fillRate": 0.69,
       "medianCandles": 3,
-      "open": 707
+      "open": 708
     },
     "1h": {
       "n": 575,
@@ -789,50 +790,22 @@
   },
   "activityNow": {
     "label": "Normal",
-    "volRatio": 0.89,
-    "depthRatio": 0.8,
-    "baselineN": 6562,
+    "volRatio": 0.98,
+    "depthRatio": 0.77,
+    "baselineN": 6563,
     "vd": 2
   },
   "tfScores": {
-    "3m": 58,
-    "5m": 60,
-    "15m": 68,
-    "1h": 72,
-    "4h": 58,
-    "1d": 28,
-    "1w": 28,
-    "1M": 28
+    "3m": 56,
+    "5m": 64,
+    "15m": 53,
+    "1h": 64,
+    "4h": 64,
+    "1d": 33,
+    "1w": 33,
+    "1M": 33
   },
   "tfScoreHist": [
-    {
-      "t": 1796180133,
-      "s": {
-        "3m": 54,
-        "5m": 43,
-        "15m": 45,
-        "1h": 45,
-        "4h": 54,
-        "1d": 51,
-        "1w": 35,
-        "1M": 35
-      },
-      "q": "dienst"
-    },
-    {
-      "t": 1796180435,
-      "s": {
-        "3m": 65,
-        "5m": 65,
-        "15m": 45,
-        "1h": 45,
-        "4h": 54,
-        "1d": 51,
-        "1w": 35,
-        "1M": 35
-      },
-      "q": "dienst"
-    },
     {
       "t": 1796180738,
       "s": {
@@ -1812,14 +1785,42 @@
         "1M": 28
       },
       "q": "dienst"
+    },
+    {
+      "t": 1796201740,
+      "s": {
+        "3m": 56,
+        "5m": 64,
+        "15m": 65,
+        "1h": 50,
+        "4h": 64,
+        "1d": 33,
+        "1w": 33,
+        "1M": 33
+      },
+      "q": "dienst"
+    },
+    {
+      "t": 1796202041,
+      "s": {
+        "3m": 56,
+        "5m": 64,
+        "15m": 53,
+        "1h": 64,
+        "4h": 64,
+        "1d": 33,
+        "1w": 33,
+        "1M": 33
+      },
+      "q": "dienst"
     }
   ],
   "tfScoresQuelle": "dienst",
   "tfRadarAlert": {
     "active": false,
-    "shortAvg": 62,
-    "longAvg": 36,
-    "spread": 27,
+    "shortAvg": 58,
+    "longAvg": 41,
+    "spread": 17,
     "dir": "kurz bullischer"
   }
 }
