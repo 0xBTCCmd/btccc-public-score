@@ -1,21 +1,23 @@
 {
-  "score": 50,
-  "confidence": 0.25,
+  "score": 36,
+  "confidence": 0.13,
   "regime": "Normal",
-  "tregime": "Seitwärts",
+  "tregime": "Abwärtstrend",
   "calMults": {
     "Trend": 1,
+    "RSI": 1,
     "CVD": 1,
     "Fear & Greed": 1,
-    "Long/Short": 1
+    "Long/Short": 1,
+    "Orderbook": 1
   },
-  "dominance": 57.63709482713336,
-  "price": 59395,
-  "t": 1796266278,
+  "dominance": 57.627677544494496,
+  "price": 59305,
+  "t": 1796266877,
   "fv": 6,
   "rearview": {
     "rvv": 2,
-    "points": 20282,
+    "points": 20283,
     "tage": 145,
     "rows": [
       {
@@ -270,51 +272,51 @@
     ],
     "tfAktuell": {
       "3m": {
-        "score": 64,
-        "typ": "high",
-        "t": 1796266275
+        "score": 36,
+        "typ": "low",
+        "t": 1796266873
       },
       "5m": {
-        "score": 64,
-        "typ": "high",
-        "t": 1796266275
+        "score": 36,
+        "typ": "low",
+        "t": 1796266873
       },
       "15m": {
-        "score": 64,
-        "typ": "high",
-        "t": 1796266275
+        "score": 44,
+        "typ": "mitte",
+        "t": 1796266873
       },
       "1h": {
-        "score": 50,
-        "typ": "mitte",
-        "t": 1796266275
+        "score": 36,
+        "typ": "low",
+        "t": 1796266873
       },
       "4h": {
-        "score": 50,
-        "typ": "mitte",
-        "t": 1796266275
+        "score": 36,
+        "typ": "low",
+        "t": 1796266873
       },
       "1d": {
-        "score": 48,
+        "score": 43,
         "typ": "mitte",
-        "t": 1796266275
+        "t": 1796266873
       },
       "1w": {
-        "score": 33,
+        "score": 28,
         "typ": "low",
-        "t": 1796266275
+        "t": 1796266873
       },
       "1M": {
-        "score": 33,
+        "score": 28,
         "typ": "low",
-        "t": 1796266275
+        "t": 1796266873
       }
     }
   },
   "recentTrack": {
-    "n": 1311,
-    "hits": 596,
-    "hitRate": 0.45461479786422576,
+    "n": 1310,
+    "hits": 595,
+    "hitRate": 0.4541984732824427,
     "windowDays": 14,
     "usingNewFormulaOnly": true
   },
@@ -379,22 +381,22 @@
     },
     {
       "pair": "CVD × Fear & Greed",
-      "agreement": 0.6369965191447041,
+      "agreement": 0.6374937841869717,
       "n": 2011
     },
     {
       "pair": "CVD × Long/Short",
-      "agreement": 0.6364992541024366,
+      "agreement": 0.6369965191447041,
       "n": 2011
     },
     {
       "pair": "CVD × Trend",
-      "agreement": 0.5938615274803711,
+      "agreement": 0.5931477516059958,
       "n": 1401
     },
     {
       "pair": "CVD × RSI",
-      "agreement": 0.5779758115849777,
+      "agreement": 0.5773392743475493,
       "n": 1571
     },
     {
@@ -513,9 +515,9 @@
       }
     }
   },
-  "pulsePoints": 20282,
-  "activityPoints": 20160,
-  "outlierPoints": 20161,
+  "pulsePoints": 20283,
+  "activityPoints": 20161,
+  "outlierPoints": 20162,
   "datenbasisSeit": 1783720226,
   "langzeitT": 1796256753,
   "trendRegimeCal": [
@@ -536,7 +538,7 @@
     }
   ],
   "konfluenz": {
-    "points": 20161,
+    "points": 20162,
     "coins": [
       {
         "sym": "DOT",
@@ -583,7 +585,7 @@
     ]
   },
   "dominanceTrend": {
-    "current": 57.64,
+    "current": 57.63,
     "recentAvg": 57.64,
     "baseAvg": 59.02,
     "delta": -1.38
@@ -789,36 +791,22 @@
   },
   "activityNow": {
     "label": "Normal",
-    "volRatio": 1.36,
-    "depthRatio": 0.94,
+    "volRatio": 1.33,
+    "depthRatio": 0.92,
     "baselineN": 6588,
     "vd": 2
   },
   "tfScores": {
-    "3m": 64,
-    "5m": 64,
-    "15m": 64,
-    "1h": 50,
-    "4h": 50,
-    "1d": 48,
-    "1w": 33,
-    "1M": 33
+    "3m": 36,
+    "5m": 36,
+    "15m": 44,
+    "1h": 36,
+    "4h": 36,
+    "1d": 43,
+    "1w": 28,
+    "1M": 28
   },
   "tfScoreHist": [
-    {
-      "t": 1796244776,
-      "s": {
-        "3m": 64,
-        "5m": 64,
-        "15m": 64,
-        "1h": 50,
-        "4h": 50,
-        "1d": 48,
-        "1w": 33,
-        "1M": 33
-      },
-      "q": "dienst"
-    },
     {
       "t": 1796245081,
       "s": {
@@ -1812,14 +1800,28 @@
         "1M": 33
       },
       "q": "dienst"
+    },
+    {
+      "t": 1796266560,
+      "s": {
+        "3m": 36,
+        "5m": 36,
+        "15m": 44,
+        "1h": 36,
+        "4h": 36,
+        "1d": 43,
+        "1w": 28,
+        "1M": 28
+      },
+      "q": "dienst"
     }
   ],
   "tfScoresQuelle": "dienst",
   "tfRadarAlert": {
     "active": false,
-    "shortAvg": 64,
-    "longAvg": 41,
-    "spread": 23,
+    "shortAvg": 39,
+    "longAvg": 34,
+    "spread": 5,
     "dir": "kurz bullischer"
   }
 }
