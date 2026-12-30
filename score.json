@@ -1,23 +1,24 @@
 {
-  "score": 70,
-  "confidence": 0.17,
+  "score": 60,
+  "confidence": 0.09,
   "regime": "Normal",
   "tregime": "Abwärtstrend",
   "calMults": {
     "Trend": 1,
     "RSI": 1,
+    "CVD": 1,
     "Fear & Greed": 1,
     "Long/Short": 1,
     "Orderbook": 1,
     "Impuls-Erschöpfung": 1
   },
-  "dominance": 54.25010826264879,
-  "price": 48618,
-  "t": 1798614707,
+  "dominance": 54.22125632576103,
+  "price": 48566,
+  "t": 1798615366,
   "fv": 6,
   "rearview": {
     "rvv": 2,
-    "points": 23856,
+    "points": 23857,
     "tage": 171,
     "rows": [
       {
@@ -272,51 +273,51 @@
     ],
     "tfAktuell": {
       "3m": {
-        "score": 39,
+        "score": 36,
         "typ": "low",
-        "t": 1798614702
+        "t": 1798615364
       },
       "5m": {
-        "score": 31,
-        "typ": "low",
-        "t": 1798614702
+        "score": 51,
+        "typ": "mitte",
+        "t": 1798615364
       },
       "15m": {
         "score": 71,
         "typ": "high",
-        "t": 1798614702
+        "t": 1798615364
       },
       "1h": {
         "score": 60,
         "typ": "high",
-        "t": 1798614702
+        "t": 1798615364
       },
       "4h": {
-        "score": 54,
+        "score": 42,
         "typ": "mitte",
-        "t": 1798614702
+        "t": 1798615364
       },
       "1d": {
         "score": 39,
         "typ": "low",
-        "t": 1798614702
+        "t": 1798615364
       },
       "1w": {
         "score": 25,
         "typ": "low",
-        "t": 1798614702
+        "t": 1798615364
       },
       "1M": {
         "score": 25,
         "typ": "low",
-        "t": 1798614702
+        "t": 1798615364
       }
     }
   },
   "recentTrack": {
-    "n": 1068,
-    "hits": 416,
-    "hitRate": 0.3895131086142322,
+    "n": 1069,
+    "hits": 417,
+    "hitRate": 0.3900841908325538,
     "windowDays": 14,
     "usingNewFormulaOnly": true
   },
@@ -331,15 +332,15 @@
       },
       {
         "windowHours": 4,
-        "flips": 2,
+        "flips": 1,
         "n": 24,
-        "flipsPerHour": 0.5,
-        "unstable": true
+        "flipsPerHour": 0.25,
+        "unstable": false
       },
       {
         "windowHours": 12,
         "flips": 5,
-        "n": 73,
+        "n": 72,
         "flipsPerHour": 0.4166666666666667,
         "unstable": false
       },
@@ -351,17 +352,17 @@
         "unstable": false
       }
     ],
-    "anyUnstable": true,
+    "anyUnstable": false,
     "worst": {
-      "windowHours": 4,
-      "flips": 2,
-      "n": 24,
-      "flipsPerHour": 0.5,
-      "unstable": true
+      "windowHours": 12,
+      "flips": 5,
+      "n": 72,
+      "flipsPerHour": 0.4166666666666667,
+      "unstable": false
     },
-    "flips": 2,
-    "n": 24,
-    "windowHours": 4
+    "flips": 5,
+    "n": 72,
+    "windowHours": 12
   },
   "redundancy": [
     {
@@ -386,33 +387,33 @@
     },
     {
       "pair": "Impuls-Erschöpfung × Orderbook",
-      "agreement": 0.6049382716049383,
-      "n": 81
+      "agreement": 0.6097560975609756,
+      "n": 82
     },
     {
       "pair": "Fear & Greed × Trend",
-      "agreement": 0.5705128205128205,
+      "agreement": 0.5714285714285714,
       "n": 1092
     },
     {
       "pair": "CVD × Fear & Greed",
-      "agreement": 0.5629850746268656,
+      "agreement": 0.5623880597014925,
       "n": 1675
     },
     {
       "pair": "CVD × Long/Short",
-      "agreement": 0.5591078066914498,
+      "agreement": 0.558364312267658,
       "n": 1345
     },
     {
       "pair": "CVD × Orderbook",
-      "agreement": 0.5458422174840085,
-      "n": 469
+      "agreement": 0.5468085106382978,
+      "n": 470
     },
     {
-      "pair": "Orderbook × Trend",
-      "agreement": 0.517799352750809,
-      "n": 309
+      "pair": "Long/Short × Trend",
+      "agreement": 0.5178378378378379,
+      "n": 925
     }
   ],
   "sessionCal": [
@@ -515,9 +516,9 @@
       }
     }
   },
-  "pulsePoints": 23856,
-  "activityPoints": 23736,
-  "outlierPoints": 23735,
+  "pulsePoints": 23857,
+  "activityPoints": 23737,
+  "outlierPoints": 23736,
   "datenbasisSeit": 1783720226,
   "langzeitT": 1798589655,
   "trendRegimeCal": [
@@ -538,7 +539,7 @@
     }
   ],
   "konfluenz": {
-    "points": 23735,
+    "points": 23736,
     "coins": [
       {
         "sym": "BNB",
@@ -585,10 +586,10 @@
     ]
   },
   "dominanceTrend": {
-    "current": 54.25,
-    "recentAvg": 54.45,
+    "current": 54.22,
+    "recentAvg": 54.44,
     "baseAvg": 57.07,
-    "delta": -2.62
+    "delta": -2.63
   },
   "weekday": [
     {
@@ -791,64 +792,22 @@
   },
   "activityNow": {
     "label": "Normal",
-    "volRatio": 0.72,
-    "depthRatio": 0.98,
+    "volRatio": 1.21,
+    "depthRatio": 0.93,
     "baselineN": 6398,
     "vd": 2
   },
   "tfScores": {
-    "3m": 39,
-    "5m": 31,
+    "3m": 36,
+    "5m": 51,
     "15m": 71,
     "1h": 60,
-    "4h": 54,
+    "4h": 42,
     "1d": 39,
     "1w": 25,
     "1M": 25
   },
   "tfScoreHist": [
-    {
-      "t": 1798592879,
-      "s": {
-        "3m": 42,
-        "5m": 40,
-        "15m": 40,
-        "1h": 33,
-        "4h": 33,
-        "1d": 42,
-        "1w": 33,
-        "1M": 33
-      },
-      "q": "dienst"
-    },
-    {
-      "t": 1798593180,
-      "s": {
-        "3m": 42,
-        "5m": 40,
-        "15m": 40,
-        "1h": 33,
-        "4h": 33,
-        "1d": 42,
-        "1w": 33,
-        "1M": 33
-      },
-      "q": "dienst"
-    },
-    {
-      "t": 1798593481,
-      "s": {
-        "3m": 42,
-        "5m": 40,
-        "15m": 40,
-        "1h": 33,
-        "4h": 33,
-        "1d": 42,
-        "1w": 33,
-        "1M": 33
-      },
-      "q": "dienst"
-    },
     {
       "t": 1798593777,
       "s": {
@@ -1814,14 +1773,56 @@
         "1M": 25
       },
       "q": "dienst"
+    },
+    {
+      "t": 1798614730,
+      "s": {
+        "3m": 49,
+        "5m": 64,
+        "15m": 71,
+        "1h": 60,
+        "4h": 54,
+        "1d": 39,
+        "1w": 25,
+        "1M": 25
+      },
+      "q": "dienst"
+    },
+    {
+      "t": 1798615057,
+      "s": {
+        "3m": 42,
+        "5m": 39,
+        "15m": 71,
+        "1h": 60,
+        "4h": 54,
+        "1d": 39,
+        "1w": 25,
+        "1M": 25
+      },
+      "q": "dienst"
+    },
+    {
+      "t": 1798615362,
+      "s": {
+        "3m": 36,
+        "5m": 51,
+        "15m": 71,
+        "1h": 60,
+        "4h": 42,
+        "1d": 39,
+        "1w": 25,
+        "1M": 25
+      },
+      "q": "dienst"
     }
   ],
   "tfScoresQuelle": "dienst",
   "tfRadarAlert": {
     "active": false,
-    "shortAvg": 47,
-    "longAvg": 36,
-    "spread": 11,
+    "shortAvg": 53,
+    "longAvg": 33,
+    "spread": 20,
     "dir": "kurz bullischer"
   }
 }
